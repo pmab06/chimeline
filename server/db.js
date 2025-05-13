@@ -1,5 +1,5 @@
-const mysql = require('mysql2');
-const dotenv = require('dotenv');
+import mysql from 'mysql2'
+import dotenv from 'dotenv'
 dotenv.config()
 
 const pool = mysql.createPool({
@@ -12,7 +12,6 @@ const pool = mysql.createPool({
     queueLimit: 0
 });
 
-
 pool.getConnection((err, connection) => {
     if (err) {
         console.log(`/!\ MySQL - Error while connecting to database: ${err.stack}`)
@@ -21,4 +20,4 @@ pool.getConnection((err, connection) => {
     console.log(`(i) MySQL - Connected to database with ID ${connection.threadId}`)
 });
 
-module.exports = pool; 
+export default pool

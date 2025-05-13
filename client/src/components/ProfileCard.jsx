@@ -11,10 +11,19 @@ function ProfileCard({ displayName = 'Unknown User', userName = 'Unknown', profi
     }
 
     return <div className="ProfileCard BorderedContainer clickable" onClick={toggle}>
-        <img className='pfp' src={`../../src/assets/${profilePicture}`} />
-        <div className="ProfileCardData">
-            <strong>{displayName}</strong>
-            <span className="subtle">@{userName}</span>
+        <div className="opened">
+            <img className='pfp' src={`../../src/assets/${profilePicture}`} />
+            <div className="ProfileCardData">
+                <strong>{displayName}</strong>
+                <span className="subtle">@{userName}</span>
+            </div>
+        </div>
+        <div className="closed">
+            <img className='pfp' src={`../../src/assets/${profilePicture}`} />
+            <div className="ProfileCardData">
+                <strong>{displayName}</strong>
+                <span className="subtle">@{userName}</span>
+            </div>
         </div>
     </div>
 }
