@@ -1,6 +1,6 @@
 function Post() {
     return <>
-        <div className="card w-100">
+        <div className="card m-2 w-100">
             <div className="card-body">
                 <div className="post-header d-flex flex-row align-items-center">
                     <img className="icon-48 me-2" src="src/assets/ChimelineUser.png"></img>
