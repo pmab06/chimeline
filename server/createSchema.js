@@ -1,4 +1,4 @@
-const pool = require('./db');
+import pool from "./db.js";
 
 const createTableQuery = `
     CREATE TABLE IF NOT EXISTS users (
