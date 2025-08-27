@@ -5,10 +5,11 @@ function Post() {
                 <div className="post-header d-flex flex-row align-items-center">
                     <img className="icon-48 me-2" src="src/assets/ChimelineUser.png"></img>
                     <div className="author-info d-flex flex-column me-2">
-                        <h3 className="card-title fs-5">Username</h3>
-                        <h4 className="fs-6">@username</h4>
+                        <h3 className="card-title fs-5 m-0">Username</h3>
+                        <small className="text-muted">@username</small>
+
                     </div>
-                    <span>1h ago</span>
+                    <small className="text-muted ms-auto">1h ago</small>
                 </div>
                 <div className="post-content">
                     <p>Hello! This is a sample post.</p>
